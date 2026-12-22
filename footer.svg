@@ -1,55 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="135" viewBox="0 0 1000 135" role="img" aria-label="Aryanxp1 Footer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="155" viewBox="0 0 1200 155" role="img" aria-label="Aryanxp1 Footer">
   <defs>
-    <linearGradient id="footerDark" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%"   stop-color="#080A12"/>
-      <stop offset="50%"  stop-color="#0B0D18"/>
-      <stop offset="100%" stop-color="#0F1222"/>
+    <linearGradient id="ftrBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811"/>
+      <stop offset="50%" stop-color="#080D1B"/>
+      <stop offset="100%" stop-color="#0D1426"/>
     </linearGradient>
 
-    <linearGradient id="footerRule" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%"   stop-color="#6366F1" stop-opacity="0"/>
-      <stop offset="50%"  stop-color="#00F0FF" stop-opacity="0.8"/>
+    <linearGradient id="ftrRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F0FF" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#00F0FF" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#33C09E" stop-opacity="0.9"/>
+      <stop offset="70%" stop-color="#8B5CF6" stop-opacity="0.8"/>
       <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
     </linearGradient>
 
-    <pattern id="footerDots" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="12" cy="12" r="1" fill="#6366F1" fill-opacity="0.08"/>
+    <pattern id="ftrDots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="0.8" fill="#64748B" fill-opacity="0.14"/>
     </pattern>
 
-    <clipPath id="footerClip">
-      <rect width="1000" height="135" rx="14"/>
+    <clipPath id="ftrClip">
+      <rect width="1200" height="155" rx="16"/>
     </clipPath>
   </defs>
 
-  <g clip-path="url(#footerClip)">
-    <rect width="1000" height="135" fill="url(#footerDark)"/>
-    <rect width="1000" height="135" fill="url(#footerDots)"/>
-    <rect x="0" y="0" width="1000" height="2" fill="url(#footerRule)"/>
+  <g clip-path="url(#ftrClip)">
+    <rect width="1200" height="155" fill="url(#ftrBg)"/>
+    <rect width="1200" height="155" fill="url(#ftrDots)"/>
+    <rect x="0" y="0" width="1200" height="2" fill="url(#ftrRule)"/>
 
-    <!-- Terminal Command -->
-    <text x="500" y="46" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13">
-      <tspan fill="#00F0FF">&gt;</tspan>
-      <tspan fill="#94A3B8"> python -c </tspan>
-      <tspan fill="#8B5CF6">"import aryan; aryan.transform(data=True, intelligence=True)"</tspan>
-    </text>
-
-    <!-- Philosophy Quote -->
-    <text x="500" y="78" text-anchor="middle"
-          font-family="Georgia,'Iowan Old Style','Times New Roman',serif" font-size="13" font-style="italic" fill="#64748B">
-      "From raw variance to decisive models. Code like Senku, think like Aizen."
-    </text>
-
-    <!-- Status Pulse and Tag -->
-    <g transform="translate(500, 108)">
-      <circle cx="-106" cy="-3" r="3.5" fill="#00F0FF">
-        <animate attributeName="opacity" values="1;0.25;1" dur="2s" repeatCount="indefinite"/>
-      </circle>
-      <text x="-92" y="1" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
-            font-size="10" letter-spacing="2.5" font-weight="600" fill="#94A3B8">
-        ARYAN VISHWAKARMA // <tspan fill="#00F0FF">GITHUB.COM/ARYANXP1</tspan>
-      </text>
+    <!-- Perspective Horizon Lines -->
+    <g stroke="#38BDF8" stroke-opacity="0.08" stroke-width="1">
+      <line x1="0" y1="130" x2="1200" y2="130"/>
+      <line x1="200" y1="155" x2="450" y2="105"/>
+      <line x1="400" y1="155" x2="530" y2="105"/>
+      <line x1="800" y1="155" x2="670" y2="105"/>
+      <line x1="1000" y1="155" x2="750" y2="105"/>
     </g>
 
-    <rect x="1" y="1" width="998" height="133" rx="14" fill="none" stroke="#6366F1" stroke-opacity="0.2" stroke-width="1.2"/>
+    <!-- Terminal Invocation + Inline Blinking Cursor (zero font-drift!) -->
+    <text x="600" y="48" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="13.5">
+      <tspan fill="#33C09E">$</tspan>
+      <tspan fill="#94A3B8"> aryan --agents </tspan>
+      <tspan fill="#00F0FF">"fail-closed"</tspan>
+      <tspan fill="#94A3B8"> --econ </tspan>
+      <tspan fill="#38BDF8">"mospi-cpi"</tspan>
+      <tspan fill="#94A3B8"> --core </tspan>
+      <tspan fill="#FBBF24">"rust+cpp20"</tspan>
+      <tspan fill="#00F0FF"> ▌<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan>
+    </text>
+
+    <!-- Quote -->
+    <text x="600" y="84" text-anchor="middle"
+          font-family="Georgia,'Iowan Old Style','Times New Roman',serif" font-size="13.5" font-style="italic" fill="#94A3B8">
+      "Data is chaotic until structured; systems are fragile until bounded."  ·  "Code like Senku, think like Aizen."
+    </text>
+
+    <!-- Status Telemetry Footer (Inline beacon prevents overlap) -->
+    <text x="600" y="122" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace"
+          font-size="10.5" letter-spacing="2.2" font-weight="700" fill="#94A3B8">
+      <tspan fill="#33C09E">●<animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/></tspan>
+      <tspan>  ARYAN VISHWAKARMA  //  MMMUT GORAKHPUR  //  </tspan>
+      <tspan fill="#00F0FF">ARYANXP1.GITHUB.IO</tspan>
+    </text>
+
+    <rect x="0.75" y="0.75" width="1198.5" height="153.5" rx="16" fill="none" stroke="#38BDF8" stroke-opacity="0.2" stroke-width="1.2"/>
   </g>
 </svg>
