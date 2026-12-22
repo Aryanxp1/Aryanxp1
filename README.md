@@ -27,7 +27,8 @@
 <img src="https://img.shields.io/badge/MMMUT_Gorakhpur-B.Tech_CSE-0284C7?style=flat-square&labelColor=080D1B" height="20"/>
 <img src="https://img.shields.io/badge/Syntax_Siege_%2725-2nd_Solo_(Aizen--x)-F59E0B?style=flat-square&labelColor=080D1B" height="20"/>
 <img src="https://img.shields.io/badge/Malaviyan_Chess_Society-Ambassador-8B5CF6?style=flat-square&labelColor=080D1B" height="20"/>
-<img src="https://img.shields.io/badge/Public_Repos-36%2B-33C09E?style=flat-square&labelColor=080D1B" height="20"/>
+<img src="https://img.shields.io/badge/Public_Repos-37%2B-33C09E?style=flat-square&labelColor=080D1B" height="20"/>
+<img src="https://img.shields.io/badge/Contributions-5%2C600%2B-00F0FF?style=flat-square&labelColor=080D1B" height="20"/>
 
 </div>
 
@@ -189,7 +190,7 @@ class AryanVishwakarma:
 <br/>
 
 <div align="center">
-  <a href="https://github.com/Aryanxp1?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_36%2B_PUBLIC_REPOSITORIES-080D1B?style=for-the-badge&labelColor=080D1B&color=00F0FF&logo=github&logoColor=00F0FF" height="30"/></a>
+  <a href="https://github.com/Aryanxp1?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_37%2B_PUBLIC_REPOSITORIES-080D1B?style=for-the-badge&labelColor=080D1B&color=00F0FF&logo=github&logoColor=00F0FF" height="30"/></a>
 </div>
 
 <br/>
