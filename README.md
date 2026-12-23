@@ -18,7 +18,7 @@
 <a href="https://aryanxp1.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-080D1B?style=for-the-badge&labelColor=080D1B&color=33C09E&logo=googlechrome&logoColor=33C09E" height="27"/></a>
 <a href="https://www.linkedin.com/in/aryan-vishwakarma-8973a3327/"><img src="https://img.shields.io/badge/LINKEDIN-080D1B?style=for-the-badge&labelColor=080D1B&color=0284C7&logo=linkedin&logoColor=38BDF8" height="27"/></a>
 <a href="https://leetcode.com/u/aizen_xp/"><img src="https://img.shields.io/badge/LEETCODE-080D1B?style=for-the-badge&labelColor=080D1B&color=F59E0B&logo=leetcode&logoColor=FBBF24" height="27"/></a>
-<a href="https://x.com/Aryanbd0u"><img src="https://img.shields.io/badge/X%20%2F%20TWITTER-080D1B?style=for-the-badge&labelColor=080D1B&color=8B5CF6&logo=x&logoColor=C084FC" height="27"/></a>
+<a href="https://x.com/Aryanxp1"><img src="https://img.shields.io/badge/X%20%2F%20TWITTER-080D1B?style=for-the-badge&labelColor=080D1B&color=8B5CF6&logo=x&logoColor=C084FC" height="27"/></a>
 <a href="https://github.com/Aryanxp1?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-080D1B?style=for-the-badge&labelColor=080D1B&color=00F0FF&logo=github&logoColor=00F0FF" height="27"/></a>
 
 <br/><br/>
@@ -294,7 +294,7 @@ class AryanVishwakarma:
 &nbsp;
 <a href="https://leetcode.com/u/aizen_xp/"><img src="https://img.shields.io/badge/LeetCode-aizen__xp-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" height="30"/></a>
 &nbsp;
-<a href="https://x.com/Aryanbd0u"><img src="https://img.shields.io/badge/X-@Aryanbd0u-080D1B?style=for-the-badge&logo=x&logoColor=white" height="30"/></a>
+<a href="https://x.com/Aryanxp1"><img src="https://img.shields.io/badge/X-@Aryanxp1-080D1B?style=for-the-badge&logo=x&logoColor=white" height="30"/></a>
 &nbsp;
 <a href="mailto:vishwakarmaaryan606@gmail.com"><img src="https://img.shields.io/badge/Email-vishwakarmaaryan606-0284C7?style=for-the-badge&logo=gmail&logoColor=white" height="30"/></a>
 
